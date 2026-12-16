@@ -9,7 +9,7 @@ description = "Local read-only DreamHost tools for MCP clients"
 requires-python = ">=3.11"
 readme = "README.md"
 license = "MIT"
-dependencies = ["httpx>=0.28,<1", "mcp>=1.26,<2", "keyring>=25,<27", "platformdirs>=4,<5", "pydantic>=2.10,<3"]
+dependencies = ["httpx>=0.28,<1", "mcp>=1.26,<3", "keyring>=25,<27", "platformdirs>=4,<5", "pydantic>=2.10,<3"]
 
 [project.scripts]
 dreamhost-mcp = "dreamhost_mcp.__main__:main"
