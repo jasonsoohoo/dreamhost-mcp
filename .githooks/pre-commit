@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+export "PATH=$PWD/.git/tools:$PWD/.venv/Scripts:$PWD/.venv/bin:$PATH"
+exec python scripts/privacy_scan.py staged

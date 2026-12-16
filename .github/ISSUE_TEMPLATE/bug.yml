@@ -1,0 +1,12 @@
+name: Bug report
+description: Describe an issue using synthetic data only
+body:
+  - type: markdown
+    attributes:
+      value: Never include logs, screenshots, local setup, credentials or account details. Report vulnerabilities privately.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Synthetic reproduction and expected behavior
+    validations:
+      required: true
